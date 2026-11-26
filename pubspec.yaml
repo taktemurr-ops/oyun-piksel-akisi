@@ -1,0 +1,24 @@
+name: oyun_piksel_akisi
+description: "Piksel Akışı – Eşleştirme merkez uygulamasının oyunu."
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  studio_core:
+    git:
+      url: https://github.com/taktemurr-ops/studio-core
+      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+  eslestirme_motoru:
+    git:
+      url: https://github.com/taktemurr-ops/eslestirme-motoru
+      ref: 48e803c3b1bca9279b854d0930fb6b5a68badb11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
